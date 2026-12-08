@@ -1,6 +1,6 @@
 # mtg-volatility-signal: the Current Volatility index
 
-**Snapshot 2026-12-07. By Cameraderie Cards. Informational only, not financial advice.**
+**Snapshot 2026-12-08. By Cameraderie Cards. Informational only, not financial advice.**
 
 Every other model in this toolkit tells you *direction*: will a card rise (buy), has it peaked
 (sell), is it about to be reprinted (brace), can you exit it (liquidity). None of them tells you
@@ -36,7 +36,7 @@ card's quoted printings change from day to day.
 Scored **30,537 cards** at this snapshot. **30,470** of them have enough
 price history for a **measured** volatility; the small remainder are imputed from a prebuilt
 volatility feature and flagged `is_imputed`. The median card has an annualized realized volatility
-of **25.6%**.
+of **25.7%**.
 
 ![Distribution](figures/fig1_distribution.png)
 
@@ -82,10 +82,10 @@ price barely moves week to week.
 
 | Bucket | Score | Cards | Median realized vol |
 |---|---|---|---|
-| Highly volatile | 75-100 | 5,787 | 58.0% |
-| Volatile | 50-75 | 9,491 | 31.3% |
-| Steady | 25-50 | 9,384 | 20.7% |
-| Stable | 0-25 | 5,875 | 8.1% |
+| Highly volatile | 75-100 | 5,831 | 58.4% |
+| Volatile | 50-75 | 9,442 | 31.2% |
+| Steady | 25-50 | 9,412 | 20.7% |
+| Stable | 0-25 | 5,852 | 7.9% |
 
 ## How this plugs into the other signals
 
