@@ -1,31 +1,31 @@
 {
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-10",
   "n_cards": 30537,
   "n_measured": 30470,
-  "median_realized_vol_pct": 25.7,
+  "median_realized_vol_pct": 25.9,
   "persistence_spearman": NaN,
   "persistence_beta": NaN,
   "median_expected_move_pct": {
-    "3mo": 13.7,
-    "6mo": 20.0,
-    "12mo": 29.4
+    "3mo": 13.8,
+    "6mo": 20.1,
+    "12mo": 29.6
   },
   "buckets": {
     "Stable": {
-      "n": 5925,
+      "n": 5958,
       "median_vol_pct": 7.9
     },
     "Steady": {
-      "n": 9317,
-      "median_vol_pct": 20.6
+      "n": 9322,
+      "median_vol_pct": 20.7
     },
     "Volatile": {
-      "n": 9494,
-      "median_vol_pct": 31.3
+      "n": 9458,
+      "median_vol_pct": 31.7
     },
     "Highly volatile": {
-      "n": 5801,
-      "median_vol_pct": 58.6
+      "n": 5799,
+      "median_vol_pct": 58.2
     }
   },
   "weights": {
