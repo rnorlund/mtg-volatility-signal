@@ -1,6 +1,6 @@
 # mtg-volatility-signal: the Current Volatility index
 
-**Snapshot 2026-12-13. By Cameraderie Cards. Informational only, not financial advice.**
+**Snapshot 2026-12-14. By Cameraderie Cards. Informational only, not financial advice.**
 
 Every other model in this toolkit tells you *direction*: will a card rise (buy), has it peaked
 (sell), is it about to be reprinted (brace), can you exit it (liquidity). None of them tells you
@@ -36,7 +36,7 @@ card's quoted printings change from day to day.
 Scored **30,537 cards** at this snapshot. **30,470** of them have enough
 price history for a **measured** volatility; the small remainder are imputed from a prebuilt
 volatility feature and flagged `is_imputed`. The median card has an annualized realized volatility
-of **25.4%**.
+of **25.6%**.
 
 ![Distribution](figures/fig1_distribution.png)
 
@@ -66,7 +66,7 @@ Because the score is a real volatility, it converts directly into the magnitudes
 toolkit needs. For every card the output carries an **expected price range** at 3, 6, and 12 months
 (lognormal +/- 1 sigma bands, about a 68% interval) built from the mean-reverting forward
 volatility, plus a measured **max drawdown**. Across all cards the median expected 12-month move is
-about **29.0%** (3-month **13.5%**, 6-month **19.7%**).
+about **29.2%** (3-month **13.7%**, 6-month **19.8%**).
 
 ![Forward range](figures/fig6_forward_range.png)
 
@@ -82,10 +82,10 @@ price barely moves week to week.
 
 | Bucket | Score | Cards | Median realized vol |
 |---|---|---|---|
-| Highly volatile | 75-100 | 5,849 | 57.2% |
-| Volatile | 50-75 | 9,452 | 30.8% |
-| Steady | 25-50 | 9,337 | 20.4% |
-| Stable | 0-25 | 5,899 | 8.2% |
+| Highly volatile | 75-100 | 5,778 | 58.1% |
+| Volatile | 50-75 | 9,461 | 31.3% |
+| Steady | 25-50 | 9,426 | 20.6% |
+| Stable | 0-25 | 5,872 | 8.0% |
 
 ## How this plugs into the other signals
 
